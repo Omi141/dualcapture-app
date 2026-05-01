@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B2240"/>
+      <stop offset="1" stop-color="#08091A"/>
+    </linearGradient>
+    <radialGradient id="ring1" cx="0.5" cy="0.35">
+      <stop offset="0" stop-color="#E9ECF5"/>
+      <stop offset="0.55" stop-color="#9097B2"/>
+      <stop offset="1" stop-color="#3A4163"/>
+    </radialGradient>
+    <radialGradient id="glass1" cx="0.4" cy="0.32">
+      <stop offset="0" stop-color="#3A4663"/>
+      <stop offset="0.5" stop-color="#0A0E1F"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <radialGradient id="pip1ring" cx="0.5" cy="0.35">
+      <stop offset="0" stop-color="#FFE2A8"/>
+      <stop offset="0.55" stop-color="#F7B23A"/>
+      <stop offset="1" stop-color="#A26410"/>
+    </radialGradient>
+    <radialGradient id="pip1glass" cx="0.4" cy="0.32">
+      <stop offset="0" stop-color="#3A2A12"/>
+      <stop offset="0.6" stop-color="#0E0700"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <radialGradient id="hilite" cx="0.4" cy="0.3">
+      <stop offset="0" stop-color="#9FD3FF" stop-opacity="0.85"/>
+      <stop offset="0.6" stop-color="#9FD3FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg1)"/>
+
+  <!-- Subtle bokeh -->
+  <circle cx="180" cy="160" r="110" fill="#FFFFFF" fill-opacity="0.04"/>
+  <circle cx="880" cy="900" r="180" fill="#FFFFFF" fill-opacity="0.03"/>
+
+  <!-- Back lens (main, big) -->
+  <g transform="translate(470 540)">
+    <circle r="320" fill="url(#ring1)"/>
+    <circle r="276" fill="#0A0E1F"/>
+    <circle r="240" fill="url(#glass1)"/>
+    <circle r="160" fill="#000"/>
+    <ellipse cx="-72" cy="-72" rx="86" ry="60" fill="url(#hilite)"/>
+    <circle cx="-78" cy="-78" r="20" fill="#FFFFFF" fill-opacity="0.92"/>
+    <!-- Aperture blades hint -->
+    <g stroke="#222" stroke-width="2" fill="none" opacity="0.55">
+      <circle r="200"/>
+      <circle r="175"/>
+    </g>
+  </g>
+
+  <!-- Front PiP lens (top-right) -->
+  <g transform="translate(770 264)">
+    <circle r="146" fill="url(#pip1ring)"/>
+    <circle r="124" fill="#0E0700"/>
+    <circle r="106" fill="url(#pip1glass)"/>
+    <circle r="68" fill="#000"/>
+    <ellipse cx="-32" cy="-32" rx="40" ry="28" fill="#FFFFFF" fill-opacity="0.42"/>
+  </g>
+</svg>
