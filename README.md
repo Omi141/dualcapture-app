@@ -1,6 +1,6 @@
-# dualCapture marketing site
+# 2Capture marketing site
 
-Static landing page for dualCapture, the dual-camera capture app for iOS.
+Static landing page for 2Capture, the dual-camera capture app for iOS.
 
 Live: see the GitHub Pages URL once this repo is configured.
 
